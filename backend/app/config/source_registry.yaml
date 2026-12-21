@@ -1,0 +1,17 @@
+sources:
+  - id: adsb_exchange
+    name: ADS-B Exchange
+    kind: sensor
+    admiralty: A1
+  - id: ais
+    name: AIS / MarineTraffic
+    kind: sensor
+    admiralty: B2
+  - id: notam
+    name: FAA NOTAM
+    kind: official
+    admiralty: A1
+  - id: curated_osint
+    name: Curated OSINT list
+    kind: social
+    admiralty: C3
